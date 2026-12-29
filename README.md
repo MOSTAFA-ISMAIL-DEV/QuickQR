@@ -1,58 +1,104 @@
-# QuickQR
+# ⚡ QuickQR
+### Fast • Simple • Smart QR Code Generator
 
-A privacy-conscious, bilingual (English / Arabic) QR code generator built with vanilla HTML, CSS and JavaScript.
+**QuickQR** is a modern, responsive QR Code Generator that allows users to create QR codes instantly from URLs and text with a clean and user-friendly interface.
 
-## Features
+🔗 **Live Demo:** [Coming Soon](#)
 
-- Create QR codes for websites, plain text, Wi-Fi networks and email (`mailto:`).
-- Validate web URLs and email addresses before generating.
-- Customize foreground/background colors and output size.
-- Add an optional PNG, JPG or WEBP center logo (up to 2 MB).
-- Download the final QR code as a PNG with the logo composited into the image.
-- Copy the encoded content.
-- Switch between English and Arabic with RTL layout.
-- Responsive dark interface with green accents.
-- Optional browser history. It is opt-in and Wi-Fi QR content/passwords are never added to history.
-- No account, backend, analytics or application server required.
+---
 
-## Run locally
+## ✨ Features
 
-1. Download or clone this repository.
-2. Open `index.html` in a modern browser, or use VS Code with the Live Server extension.
-3. The QR library and web fonts are loaded from public CDNs, so an internet connection is required.
+- 🔗 Generate QR Codes from URLs and text.
+- ⚡ Instant QR Code generation.
+- 📥 Download generated QR Codes.
+- 📱 Responsive design for mobile, tablet, and desktop.
+- 🌙 Modern Dark UI.
+- 🎨 Green & Black color theme.
+- 🌍 Arabic and English language support.
+- 🧹 Clear and reset inputs easily.
 
-## Deploy with GitHub Pages
+---
 
-1. Push the project files to the repository's root (or configure the Pages source to the folder containing `index.html`).
-2. Open **Settings → Pages** in the repository.
-3. Select **Deploy from a branch**, choose `main` and `/ (root)`, then save.
-4. Wait for the Pages deployment workflow to finish. The published URL appears in the Pages settings.
+## 🛠️ Technologies Used
 
-## Project structure
+- HTML5
+- CSS3
+- JavaScript
+- QR Code API / Library
+
+---
+
+## 📂 Project Structure
 
 ```text
 QuickQR/
+│
 ├── index.html
 ├── style.css
 ├── script.js
-└── README.md
+├── config.js
+├── README.md
+└── .gitignore
 ```
 
-## Privacy
+---
 
-QR generation happens in the browser. When history is enabled, non-Wi-Fi entries are stored in this browser's LocalStorage. Wi-Fi QR content is deliberately excluded because it can contain network credentials. Do not use the history feature on a shared device for content you consider private. Clearing site data removes locally stored history.
+## 🚀 Getting Started
 
-## Dependencies
+1. Clone the repository:
 
-- [QRCode.js](https://github.com/davidshimjs/qrcodejs) — QR generation, loaded from cdnjs with jsDelivr fallback.
-- [Google Fonts](https://fonts.google.com/) — DM Sans and Cairo.
+```bash
+git clone https://github.com/MOSTAFA-ISMAIL-DEV/QuickQR.git
+```
 
-## Before publishing
+2. Open the project folder.
 
-- Replace the GitHub profile link in `index.html` with your real profile or project repository URL.
-- Test generated QR codes with multiple phone cameras before printing or distributing them.
-- Check the live site on mobile and desktop after deployment.
+3. Run `index.html` using your browser or VS Code Live Server.
 
-## License
+---
 
-Choose a license before making the repository public. If you want others to reuse the code, consider adding an MIT `LICENSE` file and updating the copyright/author details.
+## 🎯 Project Goal
+
+The goal of QuickQR is to provide a simple and efficient tool for generating QR Codes without complicated steps.
+
+---
+
+## 👨‍💻 Developer
+
+**Mustafa Ismail**
+
+- GitHub: [@MOSTAFA-ISMAIL-DEV](https://github.com/MOSTAFA-ISMAIL-DEV)
+
+---
+
+# 🇪🇬 النسخة العربية
+
+## عن المشروع
+
+**QuickQR** هو موقع لإنشاء رموز QR Code بسرعة وسهولة من خلال الروابط والنصوص، مع واجهة عصرية وسهلة الاستخدام.
+
+## المميزات
+
+- إنشاء QR Code من الروابط والنصوص.
+- إنشاء فوري للرموز.
+- تحميل QR Code على الجهاز.
+- تصميم متجاوب مع جميع الشاشات.
+- واجهة Dark Modern.
+- ألوان أساسية Green & Black.
+- دعم اللغتين العربية والإنجليزية.
+
+## طريقة التشغيل
+
+1. حمّل المشروع باستخدام Git:
+
+```bash
+git clone https://github.com/MOSTAFA-ISMAIL-DEV/QuickQR.git
+```
+
+2. افتح مجلد المشروع باستخدام VS Code.
+3. شغّل `index.html` باستخدام المتصفح أو Live Server.
+
+---
+
+**Made with ❤️ by Mustafa Ismail**
